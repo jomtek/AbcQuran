@@ -18,5 +18,4 @@ AbcQuran uses the Flutter framework with a Riverpod MVVM-like architecture.
 
 ## Contribute
 We need your help to improve AbcQuran<br>
-- [🔊 Help us synchronize the audio data](https://www.youtube.com/watch?v=CL2cN2zhCm0)&emsp;&emsp;[(french version)](https://www.youtube.com/watch?v=p4eLZa9lC0M)
 - [📖 Read the contributor docs](CONTRIBUTE.md)
